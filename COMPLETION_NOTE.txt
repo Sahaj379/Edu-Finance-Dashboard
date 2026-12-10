@@ -1,0 +1,6 @@
+Edu Finance dashboard - Project 8 (Job ID aUCTPzBlnnjjoKnK3S2T)
+
+GitHub repository: <TO BE ADDED after you push>
+Live preview URL:  <TO BE ADDED after deploy>
+
+Status: code, README and screenshots complete. Real `npm install && npm run build` and deployment still need to be done on a networked machine; see TEST_LOG.csv (Build and Deployment rows are PENDING).
