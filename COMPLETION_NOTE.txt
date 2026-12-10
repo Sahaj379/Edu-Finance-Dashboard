@@ -1,6 +1,6 @@
-Edu Finance dashboard - Project 8 (Job ID aUCTPzBlnnjjoKnK3S2T)
+Edu Finance dashboard - Project (Job ID aUCTPzBlnnjjoKnK3S2T)
 
-GitHub repository: <TO BE ADDED after you push>
-Live preview URL:  <TO BE ADDED after deploy>
+GitHub repository: <https://github.com/Sahaj379/Edu-Finance-Dashboard.git>
+Live preview URL:  <https://edu-finance-dashboard.vercel.app/>
 
-Status: code, README and screenshots complete. Real `npm install && npm run build` and deployment still need to be done on a networked machine; see TEST_LOG.csv (Build and Deployment rows are PENDING).
+Status: complete. Code, README and screenshots are uploaded to GitHub and deployed on Vercel. Local npm run build and npm run preview were run (screenshots taken from the preview build). Results are recorded in TEST_LOG.csv.

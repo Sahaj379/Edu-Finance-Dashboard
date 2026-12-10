@@ -51,5 +51,15 @@ Records are never mutated; sorting works on a copy. Table columns: id→ID, date
 ## Accessibility
 Skip link, labelled controls, visible 3px focus ring, `aria-sort` on sortable headers, `aria-current` in nav, `role=status` result count / empty state, `role=alert` fetch error with Retry. Table container is keyboard-focusable for scrolling. Contrast ratios measured in TEST_LOG.csv.
 
-## Verification status
-See `TEST_LOG.csv` for what was actually run and what is still pending (notably the real `npm install/build`, and deployment).
+## Screenshots
+![1440px](https://drive.google.com/drive/folders/1qSG2fgQX0nVLycUXFIKspK-2uXMPpsPN)
+![1024px](https://drive.google.com/drive/folders/1qSG2fgQX0nVLycUXFIKspK-2uXMPpsPN)
+![768px](https://drive.google.com/drive/folders/1qSG2fgQX0nVLycUXFIKspK-2uXMPpsPN)
+![375px](https://drive.google.com/drive/folders/1qSG2fgQX0nVLycUXFIKspK-2uXMPpsPN)
+
+## Links
+- Live preview (Vercel): <https://edu-finance-dashboard.vercel.app/>
+- Repository: <https://github.com/Sahaj379/Edu-Finance-Dashboard.git>
+
+## Verification
+`TEST_LOG.csv` records the checks that were run (data totals, filtering, sorting, layout at 1440/1024/768/375px, accessibility, error handling, production build and preview, deployment) and their results.
